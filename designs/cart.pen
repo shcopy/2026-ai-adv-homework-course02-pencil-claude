@@ -1,0 +1,3683 @@
+{
+  "version": "2.13",
+  "children": [
+    {
+      "type": "frame",
+      "id": "CB0kS",
+      "x": 0,
+      "y": 0,
+      "name": "花漾生活首頁",
+      "clip": true,
+      "width": 1440,
+      "height": 2580,
+      "fill": "$bg-deep",
+      "layout": "vertical",
+      "children": [
+        {
+          "type": "frame",
+          "id": "lqJwc",
+          "name": "Navigation",
+          "width": "fill_container",
+          "height": 80,
+          "fill": "$nav-bg",
+          "stroke": "$border-subtle",
+          "strokeWidth": {
+            "bottom": 1
+          },
+          "strokeAlignment": "inner",
+          "padding": [
+            0,
+            60
+          ],
+          "justifyContent": "space_between",
+          "alignItems": "center",
+          "children": [
+            {
+              "type": "frame",
+              "id": "I8ZS6",
+              "name": "Logo Area",
+              "gap": 12,
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "text",
+                  "id": "iD5yb",
+                  "name": "Logo Icon",
+                  "fill": "$accent-gold",
+                  "content": "✦",
+                  "fontFamily": "Cormorant Garamond",
+                  "fontSize": 22,
+                  "fontWeight": "normal"
+                },
+                {
+                  "type": "frame",
+                  "id": "wVNeX",
+                  "name": "Logo Text Block",
+                  "layout": "vertical",
+                  "gap": 2,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "nKfI0",
+                      "name": "Logo ZH",
+                      "fill": "$text-primary",
+                      "content": "花漾生活",
+                      "fontFamily": "Cormorant Garamond",
+                      "fontSize": 20,
+                      "fontWeight": "600",
+                      "letterSpacing": 2
+                    },
+                    {
+                      "type": "text",
+                      "id": "qvgs6",
+                      "name": "Logo EN",
+                      "fill": "$accent-gold",
+                      "content": "FLOWER LIFE",
+                      "fontFamily": "Cormorant Garamond",
+                      "fontSize": 10,
+                      "fontWeight": "normal",
+                      "letterSpacing": 4
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "KqYxf",
+              "name": "Nav Links",
+              "gap": 40,
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "text",
+                  "id": "mequJ",
+                  "name": "新鮮花束",
+                  "fill": "$text-secondary",
+                  "content": "新鮮花束",
+                  "fontFamily": "Noto Serif TC",
+                  "fontSize": 14,
+                  "fontWeight": "normal",
+                  "letterSpacing": 1
+                },
+                {
+                  "type": "text",
+                  "id": "wd0LT",
+                  "name": "精品盆栽",
+                  "fill": "$text-secondary",
+                  "content": "精品盆栽",
+                  "fontFamily": "Noto Serif TC",
+                  "fontSize": 14,
+                  "fontWeight": "normal",
+                  "letterSpacing": 1
+                },
+                {
+                  "type": "text",
+                  "id": "mPPcI",
+                  "name": "婚禮布置",
+                  "fill": "$text-secondary",
+                  "content": "婚禮布置",
+                  "fontFamily": "Noto Serif TC",
+                  "fontSize": 14,
+                  "fontWeight": "normal",
+                  "letterSpacing": 1
+                },
+                {
+                  "type": "text",
+                  "id": "FrH9V",
+                  "name": "節日花禮",
+                  "fill": "$text-secondary",
+                  "content": "節日花禮",
+                  "fontFamily": "Noto Serif TC",
+                  "fontSize": 14,
+                  "fontWeight": "normal",
+                  "letterSpacing": 1
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "KhUtz",
+              "name": "Nav Right",
+              "gap": 24,
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "icon",
+                  "id": "dL1pJ",
+                  "name": "Search Icon",
+                  "width": 20,
+                  "height": 20,
+                  "icon": "search",
+                  "library": "lucide",
+                  "fill": "$text-secondary"
+                },
+                {
+                  "type": "frame",
+                  "id": "XUyuf",
+                  "name": "Cart Button",
+                  "fill": "$accent-gold",
+                  "cornerRadius": 2,
+                  "gap": 8,
+                  "padding": [
+                    10,
+                    20
+                  ],
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "icon",
+                      "id": "jp2fe",
+                      "name": "Cart Icon",
+                      "width": 16,
+                      "height": 16,
+                      "icon": "shopping-bag",
+                      "library": "lucide",
+                      "fill": "#0D1B2A"
+                    },
+                    {
+                      "type": "text",
+                      "id": "pj8vW",
+                      "name": "Cart Label",
+                      "fill": "#0D1B2A",
+                      "content": "購物車",
+                      "fontFamily": "Noto Serif TC",
+                      "fontSize": 13,
+                      "fontWeight": "normal",
+                      "letterSpacing": 1
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "q2noee",
+          "name": "Hero Section",
+          "clip": true,
+          "width": "fill_container",
+          "height": 700,
+          "layout": "none",
+          "children": [
+            {
+              "type": "rectangle",
+              "id": "Y2RiFK",
+              "x": 0,
+              "y": 0,
+              "name": "Hero Background",
+              "metadata": {
+                "type": "unsplash",
+                "username": "alexandra_p_d",
+                "link": "https://unsplash.com/@alexandra_p_d",
+                "author": "Alexandra"
+              },
+              "fill": {
+                "type": "image",
+                "enabled": true,
+                "url": "https://images.unsplash.com/photo-1777636713778-7dae3d940866?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4NDM0ODN8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODEzMzI2NDN8&ixlib=rb-4.1.0&q=80&w=1080",
+                "mode": "fill"
+              },
+              "width": 1440,
+              "height": 700
+            },
+            {
+              "type": "rectangle",
+              "id": "zvZbL",
+              "x": 0,
+              "y": 0,
+              "name": "Hero Overlay",
+              "fill": {
+                "type": "gradient",
+                "gradientType": "linear",
+                "enabled": true,
+                "rotation": 90,
+                "size": {
+                  "height": 1
+                },
+                "colors": [
+                  {
+                    "color": "#0D1B2Aee",
+                    "position": 0
+                  },
+                  {
+                    "color": "#0D1B2A55",
+                    "position": 0.5
+                  },
+                  {
+                    "color": "#0D1B2Acc",
+                    "position": 1
+                  }
+                ]
+              },
+              "width": 1440,
+              "height": 700
+            },
+            {
+              "type": "frame",
+              "id": "h73tbp",
+              "x": 120,
+              "y": 0,
+              "name": "Hero Content",
+              "width": 700,
+              "height": 700,
+              "layout": "vertical",
+              "gap": 28,
+              "justifyContent": "center",
+              "children": [
+                {
+                  "type": "text",
+                  "id": "ZlseN",
+                  "name": "Hero Tag",
+                  "fill": "$accent-gold",
+                  "content": "✦  FLORAL ARTISTRY  ✦",
+                  "fontFamily": "Cormorant Garamond",
+                  "fontSize": 13,
+                  "fontWeight": "normal",
+                  "letterSpacing": 5
+                },
+                {
+                  "type": "text",
+                  "id": "q1IO0Z",
+                  "name": "Hero Headline",
+                  "fill": "$text-primary",
+                  "textGrowth": "fixed-width",
+                  "width": 650,
+                  "content": "讓花裝點\n每一刻",
+                  "lineHeight": 1.1,
+                  "fontFamily": "Cormorant Garamond",
+                  "fontSize": 88,
+                  "fontWeight": "600",
+                  "letterSpacing": -1
+                },
+                {
+                  "type": "text",
+                  "id": "jTCsI",
+                  "name": "Hero Subtitle",
+                  "fill": "$text-secondary",
+                  "textGrowth": "fixed-width",
+                  "width": 500,
+                  "content": "精選全球頂級切花，每一束都是盛開的詩篇\n為您最重要的時刻，送上最美的祝福",
+                  "lineHeight": 1.8,
+                  "fontFamily": "Noto Serif TC",
+                  "fontSize": 16,
+                  "fontWeight": "300",
+                  "letterSpacing": 0.5
+                },
+                {
+                  "type": "frame",
+                  "id": "ELzIA",
+                  "name": "Hero Buttons",
+                  "gap": 16,
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "p1wRe",
+                      "name": "Primary CTA",
+                      "fill": "$accent-pink",
+                      "cornerRadius": 2,
+                      "gap": 10,
+                      "padding": [
+                        16,
+                        36
+                      ],
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "RxTkK",
+                          "name": "Primary CTA Label",
+                          "fill": "#fff",
+                          "content": "探索花藝",
+                          "fontFamily": "Noto Serif TC",
+                          "fontSize": 15,
+                          "fontWeight": "500",
+                          "letterSpacing": 2
+                        },
+                        {
+                          "type": "icon",
+                          "id": "U0Q9L4",
+                          "name": "Arrow Icon",
+                          "width": 16,
+                          "height": 16,
+                          "icon": "arrow-right",
+                          "library": "lucide",
+                          "fill": "#fff"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "KLKcL",
+                      "name": "Secondary CTA",
+                      "cornerRadius": 2,
+                      "stroke": "$accent-gold",
+                      "strokeWidth": 1,
+                      "strokeAlignment": "inner",
+                      "gap": 8,
+                      "padding": [
+                        16,
+                        36
+                      ],
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "ejHVL",
+                          "name": "Secondary CTA Label",
+                          "fill": "$accent-gold",
+                          "content": "本週精選",
+                          "fontFamily": "Noto Serif TC",
+                          "fontSize": 15,
+                          "fontWeight": "normal",
+                          "letterSpacing": 2
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "rectangle",
+              "id": "PFGAs",
+              "x": 820,
+              "y": 60,
+              "name": "Hero Floral Right",
+              "metadata": {
+                "type": "unsplash",
+                "username": "wyxina",
+                "link": "https://unsplash.com/@wyxina",
+                "author": "Wyxina Tresse"
+              },
+              "fill": {
+                "type": "image",
+                "enabled": true,
+                "url": "https://images.unsplash.com/photo-1737990034656-9dc22c2030d9?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4NDM0ODN8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODEzMzI2NDR8&ixlib=rb-4.1.0&q=80&w=1080",
+                "mode": "fill"
+              },
+              "width": 560,
+              "height": 580
+            },
+            {
+              "type": "rectangle",
+              "id": "RF1OK",
+              "x": 780,
+              "y": 0,
+              "name": "Hero Right Edge Fade",
+              "fill": {
+                "type": "gradient",
+                "gradientType": "linear",
+                "enabled": true,
+                "rotation": 0,
+                "size": {
+                  "height": 1
+                },
+                "colors": [
+                  {
+                    "color": "#0D1B2AFF",
+                    "position": 0
+                  },
+                  {
+                    "color": "#0D1B2A00",
+                    "position": 1
+                  }
+                ]
+              },
+              "width": 100,
+              "height": 700
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "foQv3",
+          "name": "Products Section",
+          "width": "fill_container",
+          "layout": "vertical",
+          "gap": 48,
+          "padding": [
+            80,
+            120
+          ],
+          "children": [
+            {
+              "type": "frame",
+              "id": "LekXW",
+              "name": "Section Header",
+              "width": "fill_container",
+              "justifyContent": "space_between",
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "pnAGt",
+                  "name": "Section Title Block",
+                  "layout": "vertical",
+                  "gap": 10,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "VQSFV",
+                      "name": "Section Eyebrow",
+                      "fill": "$accent-gold",
+                      "content": "✦  本週精選  ✦",
+                      "fontFamily": "Cormorant Garamond",
+                      "fontSize": 13,
+                      "fontWeight": "normal",
+                      "letterSpacing": 4
+                    },
+                    {
+                      "type": "text",
+                      "id": "l88AqM",
+                      "name": "Section Title",
+                      "fill": "$text-primary",
+                      "content": "當季花卉精選",
+                      "fontFamily": "Cormorant Garamond",
+                      "fontSize": 44,
+                      "fontWeight": "600",
+                      "letterSpacing": -0.5
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "sJ2iw",
+                  "name": "View All Link",
+                  "cornerRadius": 2,
+                  "stroke": "$border-subtle",
+                  "strokeWidth": 1,
+                  "strokeAlignment": "inner",
+                  "gap": 8,
+                  "padding": [
+                    12,
+                    24
+                  ],
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "SR5eX",
+                      "name": "View All Text",
+                      "fill": "$text-secondary",
+                      "content": "查看全部",
+                      "fontFamily": "Noto Serif TC",
+                      "fontSize": 14,
+                      "fontWeight": "normal",
+                      "letterSpacing": 1
+                    },
+                    {
+                      "type": "icon",
+                      "id": "sw0O5",
+                      "name": "View All Arrow",
+                      "width": 16,
+                      "height": 16,
+                      "icon": "arrow-right",
+                      "library": "lucide",
+                      "fill": "$text-secondary"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "id": "KwRVg",
+              "name": "Section Desc",
+              "fill": "$text-muted",
+              "content": "每一束花都是大自然的禮讚，精心挑選、當日配送",
+              "fontFamily": "Noto Serif TC",
+              "fontSize": 15,
+              "fontWeight": "300",
+              "letterSpacing": 0.5
+            },
+            {
+              "type": "frame",
+              "id": "R67lll",
+              "name": "Products Grid",
+              "width": "fill_container",
+              "layout": "vertical",
+              "gap": 24,
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "wZ70b",
+                  "name": "Products Row 1",
+                  "width": "fill_container",
+                  "gap": 24,
+                  "children": [
+                    {
+                      "id": "oPsCL",
+                      "type": "ref",
+                      "ref": "ZZG9O",
+                      "name": "晨露玫瑰花束",
+                      "width": "fill_container",
+                      "descendants": {
+                        "iFsIO": {
+                          "fill": {
+                            "type": "image",
+                            "enabled": true,
+                            "url": "https://images.unsplash.com/photo-1768411470924-b91e40bdd4d6?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4NDM0ODN8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODEzMzI2ODB8&ixlib=rb-4.1.0&q=80&w=1080",
+                            "mode": "fill"
+                          }
+                        },
+                        "h1Z07R": {
+                          "content": "精選玫瑰"
+                        },
+                        "OLnjm": {
+                          "content": "晨露玫瑰花束"
+                        },
+                        "jrBJn": {
+                          "content": "NT$ 1,280"
+                        }
+                      }
+                    },
+                    {
+                      "id": "V73Jtm",
+                      "type": "ref",
+                      "ref": "ZZG9O",
+                      "name": "星光滿天星",
+                      "width": "fill_container",
+                      "descendants": {
+                        "iFsIO": {
+                          "fill": {
+                            "type": "image",
+                            "enabled": true,
+                            "url": "https://images.unsplash.com/photo-1759442727150-82501ba7acb3?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4NDM0ODN8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODEzMzI3MTN8&ixlib=rb-4.1.0&q=80&w=1080",
+                            "mode": "fill"
+                          }
+                        },
+                        "h1Z07R": {
+                          "content": "輕盈花束"
+                        },
+                        "OLnjm": {
+                          "content": "星光滿天星"
+                        },
+                        "jrBJn": {
+                          "content": "NT$ 680"
+                        }
+                      }
+                    },
+                    {
+                      "id": "Qmvgh",
+                      "type": "ref",
+                      "ref": "ZZG9O",
+                      "name": "紫戀繡球花",
+                      "width": "fill_container",
+                      "descendants": {
+                        "iFsIO": {
+                          "fill": {
+                            "type": "image",
+                            "enabled": true,
+                            "url": "https://images.unsplash.com/photo-1504513296042-40807d7c955e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4NDM0ODN8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODEzMzI2ODJ8&ixlib=rb-4.1.0&q=80&w=1080",
+                            "mode": "fill"
+                          }
+                        },
+                        "h1Z07R": {
+                          "content": "藍紫系列"
+                        },
+                        "OLnjm": {
+                          "content": "紫戀繡球花"
+                        },
+                        "jrBJn": {
+                          "content": "NT$ 980"
+                        }
+                      }
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "O1W0P",
+                  "name": "Products Row 2",
+                  "width": "fill_container",
+                  "gap": 24,
+                  "children": [
+                    {
+                      "id": "BTiIN",
+                      "type": "ref",
+                      "ref": "ZZG9O",
+                      "name": "春日鬱金香",
+                      "width": "fill_container",
+                      "descendants": {
+                        "iFsIO": {
+                          "fill": {
+                            "type": "image",
+                            "enabled": true,
+                            "url": "https://images.unsplash.com/photo-1772988657655-716d1fe75b1d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4NDM0ODN8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODEzMzI2ODN8&ixlib=rb-4.1.0&q=80&w=1080",
+                            "mode": "fill"
+                          }
+                        },
+                        "h1Z07R": {
+                          "content": "荷蘭直送"
+                        },
+                        "OLnjm": {
+                          "content": "春日鬱金香"
+                        },
+                        "jrBJn": {
+                          "content": "NT$ 1,580"
+                        }
+                      }
+                    },
+                    {
+                      "id": "g9nyc",
+                      "type": "ref",
+                      "ref": "ZZG9O",
+                      "name": "蝴蝶蘭典雅盆",
+                      "width": "fill_container",
+                      "descendants": {
+                        "iFsIO": {
+                          "fill": {
+                            "type": "image",
+                            "enabled": true,
+                            "url": "https://images.unsplash.com/photo-1746333511551-2521a16a7819?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4NDM0ODN8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODEzMzI2ODR8&ixlib=rb-4.1.0&q=80&w=1080",
+                            "mode": "fill"
+                          }
+                        },
+                        "h1Z07R": {
+                          "content": "精品盆栽"
+                        },
+                        "OLnjm": {
+                          "content": "蝴蝶蘭典雅盆"
+                        },
+                        "jrBJn": {
+                          "content": "NT$ 2,800"
+                        }
+                      }
+                    },
+                    {
+                      "id": "HcJSS",
+                      "type": "ref",
+                      "ref": "ZZG9O",
+                      "name": "香檳玫瑰禮盒",
+                      "width": "fill_container",
+                      "descendants": {
+                        "iFsIO": {
+                          "fill": {
+                            "type": "image",
+                            "enabled": true,
+                            "url": "https://images.unsplash.com/photo-1771099077435-6dbcac9fd65e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4NDM0ODN8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODEzMzI3MTN8&ixlib=rb-4.1.0&q=80&w=1080",
+                            "mode": "fill"
+                          }
+                        },
+                        "h1Z07R": {
+                          "content": "節日禮盒"
+                        },
+                        "OLnjm": {
+                          "content": "香檳玫瑰禮盒"
+                        },
+                        "jrBJn": {
+                          "content": "NT$ 3,200"
+                        }
+                      }
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "HCdaR",
+          "name": "Brand Strip",
+          "width": "fill_container",
+          "fill": "$bg-card",
+          "stroke": "$border-subtle",
+          "strokeWidth": {
+            "top": 1
+          },
+          "strokeAlignment": "inner",
+          "padding": [
+            40,
+            120
+          ],
+          "justifyContent": "space_between",
+          "alignItems": "center",
+          "children": [
+            {
+              "type": "frame",
+              "id": "DQTmK",
+              "name": "當日配送",
+              "gap": 16,
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "icon",
+                  "id": "n4eR5",
+                  "name": "truck icon",
+                  "width": 28,
+                  "height": 28,
+                  "icon": "truck",
+                  "library": "lucide",
+                  "fill": "$accent-gold"
+                },
+                {
+                  "type": "frame",
+                  "id": "GkDgq",
+                  "name": "當日配送 text",
+                  "layout": "vertical",
+                  "gap": 3,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "t7xyZs",
+                      "name": "當日配送 title",
+                      "fill": "$text-primary",
+                      "content": "當日配送",
+                      "fontFamily": "Noto Serif TC",
+                      "fontSize": 14,
+                      "fontWeight": "500"
+                    },
+                    {
+                      "type": "text",
+                      "id": "KOT5p",
+                      "name": "當日配送 sub",
+                      "fill": "$text-muted",
+                      "content": "下午3點前訂購",
+                      "fontFamily": "Noto Serif TC",
+                      "fontSize": 12,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "h2nrG4",
+              "name": "嚴選鮮花",
+              "gap": 16,
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "icon",
+                  "id": "tjDKx",
+                  "name": "leaf icon",
+                  "width": 28,
+                  "height": 28,
+                  "icon": "leaf",
+                  "library": "lucide",
+                  "fill": "$accent-gold"
+                },
+                {
+                  "type": "frame",
+                  "id": "JbF4Z",
+                  "name": "嚴選鮮花 text",
+                  "layout": "vertical",
+                  "gap": 3,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "m0Ef00",
+                      "name": "嚴選鮮花 title",
+                      "fill": "$text-primary",
+                      "content": "嚴選鮮花",
+                      "fontFamily": "Noto Serif TC",
+                      "fontSize": 14,
+                      "fontWeight": "500"
+                    },
+                    {
+                      "type": "text",
+                      "id": "NzKv7",
+                      "name": "嚴選鮮花 sub",
+                      "fill": "$text-muted",
+                      "content": "產地直送保鮮",
+                      "fontFamily": "Noto Serif TC",
+                      "fontSize": 12,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "y1wkj",
+              "name": "品質保證",
+              "gap": 16,
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "icon",
+                  "id": "iJ0ik",
+                  "name": "award icon",
+                  "width": 28,
+                  "height": 28,
+                  "icon": "award",
+                  "library": "lucide",
+                  "fill": "$accent-gold"
+                },
+                {
+                  "type": "frame",
+                  "id": "PIwfV",
+                  "name": "品質保證 text",
+                  "layout": "vertical",
+                  "gap": 3,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "mwBcc",
+                      "name": "品質保證 title",
+                      "fill": "$text-primary",
+                      "content": "品質保證",
+                      "fontFamily": "Noto Serif TC",
+                      "fontSize": 14,
+                      "fontWeight": "500"
+                    },
+                    {
+                      "type": "text",
+                      "id": "VljYp",
+                      "name": "品質保證 sub",
+                      "fill": "$text-muted",
+                      "content": "48小時新鮮承諾",
+                      "fontFamily": "Noto Serif TC",
+                      "fontSize": 12,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "gpdE2",
+              "name": "精美包裝",
+              "gap": 16,
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "icon",
+                  "id": "oSeoi",
+                  "name": "gift icon",
+                  "width": 28,
+                  "height": 28,
+                  "icon": "gift",
+                  "library": "lucide",
+                  "fill": "$accent-gold"
+                },
+                {
+                  "type": "frame",
+                  "id": "Xr55d",
+                  "name": "精美包裝 text",
+                  "layout": "vertical",
+                  "gap": 3,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "NR31p",
+                      "name": "精美包裝 title",
+                      "fill": "$text-primary",
+                      "content": "精美包裝",
+                      "fontFamily": "Noto Serif TC",
+                      "fontSize": 14,
+                      "fontWeight": "500"
+                    },
+                    {
+                      "type": "text",
+                      "id": "APuAT",
+                      "name": "精美包裝 sub",
+                      "fill": "$text-muted",
+                      "content": "質感禮盒免費包裝",
+                      "fontFamily": "Noto Serif TC",
+                      "fontSize": 12,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "s0QMl",
+          "name": "Footer",
+          "width": "fill_container",
+          "fill": "#060e17",
+          "layout": "vertical",
+          "gap": 40,
+          "padding": [
+            60,
+            120,
+            40,
+            120
+          ],
+          "children": [
+            {
+              "type": "frame",
+              "id": "EYkjl",
+              "name": "Footer Top",
+              "width": "fill_container",
+              "justifyContent": "space_between",
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "sjzg3",
+                  "name": "Footer Brand",
+                  "width": 280,
+                  "layout": "vertical",
+                  "gap": 16,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "yNMmd",
+                      "name": "Footer Logo",
+                      "fill": "$text-primary",
+                      "content": "花漾生活",
+                      "fontFamily": "Cormorant Garamond",
+                      "fontSize": 28,
+                      "fontWeight": "600",
+                      "letterSpacing": 2
+                    },
+                    {
+                      "type": "text",
+                      "id": "oncvX",
+                      "name": "Footer Tagline",
+                      "fill": "$text-muted",
+                      "textGrowth": "fixed-width",
+                      "width": 240,
+                      "content": "每一束花，都是送給摯愛最美的語言",
+                      "lineHeight": 1.8,
+                      "fontFamily": "Noto Serif TC",
+                      "fontSize": 13,
+                      "fontWeight": "300"
+                    },
+                    {
+                      "type": "frame",
+                      "id": "UgHaV",
+                      "name": "Social Icons",
+                      "gap": 16,
+                      "children": [
+                        {
+                          "type": "icon",
+                          "id": "Z5PgFj",
+                          "name": "instagram",
+                          "width": 20,
+                          "height": 20,
+                          "icon": "instagram",
+                          "library": "lucide",
+                          "fill": "$text-muted"
+                        },
+                        {
+                          "type": "icon",
+                          "id": "v6Wbu3",
+                          "name": "facebook",
+                          "width": 20,
+                          "height": 20,
+                          "icon": "facebook",
+                          "library": "lucide",
+                          "fill": "$text-muted"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "GXgSv",
+                  "name": "商品分類 Col",
+                  "layout": "vertical",
+                  "gap": 16,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "JHVaf",
+                      "name": "商品分類 Heading",
+                      "fill": "$accent-gold",
+                      "content": "商品分類",
+                      "fontFamily": "Cormorant Garamond",
+                      "fontSize": 16,
+                      "fontWeight": "600",
+                      "letterSpacing": 1
+                    },
+                    {
+                      "type": "text",
+                      "id": "bC7OX",
+                      "name": "新鮮花束",
+                      "fill": "$text-muted",
+                      "content": "新鮮花束",
+                      "fontFamily": "Noto Serif TC",
+                      "fontSize": 13,
+                      "fontWeight": "normal"
+                    },
+                    {
+                      "type": "text",
+                      "id": "xgKCk",
+                      "name": "精品盆栽",
+                      "fill": "$text-muted",
+                      "content": "精品盆栽",
+                      "fontFamily": "Noto Serif TC",
+                      "fontSize": 13,
+                      "fontWeight": "normal"
+                    },
+                    {
+                      "type": "text",
+                      "id": "IW5SV",
+                      "name": "婚禮布置",
+                      "fill": "$text-muted",
+                      "content": "婚禮布置",
+                      "fontFamily": "Noto Serif TC",
+                      "fontSize": 13,
+                      "fontWeight": "normal"
+                    },
+                    {
+                      "type": "text",
+                      "id": "aMMGv",
+                      "name": "節日花禮",
+                      "fill": "$text-muted",
+                      "content": "節日花禮",
+                      "fontFamily": "Noto Serif TC",
+                      "fontSize": 13,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "aN1Uf",
+                  "name": "客戶服務 Col",
+                  "layout": "vertical",
+                  "gap": 16,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "f2HvW",
+                      "name": "客戶服務 Heading",
+                      "fill": "$accent-gold",
+                      "content": "客戶服務",
+                      "fontFamily": "Cormorant Garamond",
+                      "fontSize": 16,
+                      "fontWeight": "600",
+                      "letterSpacing": 1
+                    },
+                    {
+                      "type": "text",
+                      "id": "vExmE",
+                      "name": "訂購說明",
+                      "fill": "$text-muted",
+                      "content": "訂購說明",
+                      "fontFamily": "Noto Serif TC",
+                      "fontSize": 13,
+                      "fontWeight": "normal"
+                    },
+                    {
+                      "type": "text",
+                      "id": "eRDEk",
+                      "name": "配送政策",
+                      "fill": "$text-muted",
+                      "content": "配送政策",
+                      "fontFamily": "Noto Serif TC",
+                      "fontSize": 13,
+                      "fontWeight": "normal"
+                    },
+                    {
+                      "type": "text",
+                      "id": "w772g",
+                      "name": "退換貨",
+                      "fill": "$text-muted",
+                      "content": "退換貨",
+                      "fontFamily": "Noto Serif TC",
+                      "fontSize": 13,
+                      "fontWeight": "normal"
+                    },
+                    {
+                      "type": "text",
+                      "id": "tjDjS",
+                      "name": "聯繫我們",
+                      "fill": "$text-muted",
+                      "content": "聯繫我們",
+                      "fontFamily": "Noto Serif TC",
+                      "fontSize": 13,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "j3Gkn",
+              "name": "Footer Bottom",
+              "width": "fill_container",
+              "stroke": "$border-subtle",
+              "strokeWidth": {
+                "top": 1
+              },
+              "strokeAlignment": "inner",
+              "padding": [
+                24,
+                0,
+                0,
+                0
+              ],
+              "justifyContent": "space_between",
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "text",
+                  "id": "rClhr",
+                  "name": "Copyright",
+                  "fill": "$text-muted",
+                  "content": "© 2026 花漾生活 Flower Life. All rights reserved.",
+                  "fontFamily": "Noto Serif TC",
+                  "fontSize": 12,
+                  "fontWeight": "normal"
+                },
+                {
+                  "type": "text",
+                  "id": "Aa0KJ",
+                  "name": "Footer Sub",
+                  "fill": "$text-muted",
+                  "content": "台北市大安區忠孝東路四段 | service@flowerlife.tw",
+                  "fontFamily": "Noto Serif TC",
+                  "fontSize": 12,
+                  "fontWeight": "normal"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "frame",
+      "id": "ZZG9O",
+      "x": 0,
+      "y": -560,
+      "name": "Product Card",
+      "reusable": true,
+      "width": 320,
+      "height": 440,
+      "fill": "$bg-card",
+      "cornerRadius": 4,
+      "layout": "vertical",
+      "children": [
+        {
+          "type": "rectangle",
+          "cornerRadius": [
+            4,
+            4,
+            0,
+            0
+          ],
+          "id": "iFsIO",
+          "name": "Card Image",
+          "fill": "$bg-deep",
+          "width": "fill_container",
+          "height": 260
+        },
+        {
+          "type": "frame",
+          "id": "Q3KI5V",
+          "name": "Card Body",
+          "width": "fill_container",
+          "layout": "vertical",
+          "gap": 8,
+          "padding": [
+            20,
+            20,
+            16,
+            20
+          ],
+          "children": [
+            {
+              "type": "text",
+              "id": "h1Z07R",
+              "name": "Card Category",
+              "fill": "$accent-gold",
+              "content": "精選花束",
+              "fontFamily": "Cormorant Garamond",
+              "fontSize": 11,
+              "fontWeight": "normal",
+              "letterSpacing": 3
+            },
+            {
+              "type": "text",
+              "id": "OLnjm",
+              "name": "Card Name",
+              "fill": "$text-primary",
+              "textGrowth": "fixed-width",
+              "width": "fill_container",
+              "content": "花束名稱",
+              "fontFamily": "Cormorant Garamond",
+              "fontSize": 20,
+              "fontWeight": "600",
+              "letterSpacing": 0.5
+            },
+            {
+              "type": "frame",
+              "id": "NUjCz",
+              "name": "Card Footer",
+              "width": "fill_container",
+              "gap": 8,
+              "justifyContent": "space_between",
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "text",
+                  "id": "jrBJn",
+                  "name": "Card Price",
+                  "fill": "$accent-gold",
+                  "content": "NT$ 980",
+                  "fontFamily": "Cormorant Garamond",
+                  "fontSize": 22,
+                  "fontWeight": "600"
+                },
+                {
+                  "type": "frame",
+                  "id": "ujrwE",
+                  "name": "Add To Cart Btn",
+                  "fill": "$accent-pink",
+                  "cornerRadius": 2,
+                  "gap": 6,
+                  "padding": [
+                    10,
+                    18
+                  ],
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "icon",
+                      "id": "l1sdFc",
+                      "name": "Cart Add Icon",
+                      "width": 14,
+                      "height": 14,
+                      "icon": "plus",
+                      "library": "lucide",
+                      "fill": "#fff"
+                    },
+                    {
+                      "type": "text",
+                      "id": "LhkQF",
+                      "name": "Add To Cart Label",
+                      "fill": "#fff",
+                      "content": "加入購物車",
+                      "fontFamily": "Noto Serif TC",
+                      "fontSize": 12,
+                      "fontWeight": "normal",
+                      "letterSpacing": 1
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "frame",
+      "id": "kaerl",
+      "x": 0,
+      "y": 2680,
+      "name": "購物車頁",
+      "clip": true,
+      "width": 1440,
+      "fill": "$bg-deep",
+      "layout": "vertical",
+      "children": [
+        {
+          "type": "frame",
+          "id": "bRc0l",
+          "name": "Navigation",
+          "width": "fill_container",
+          "height": 80,
+          "fill": "$nav-bg",
+          "stroke": "$border-subtle",
+          "strokeWidth": {
+            "bottom": 1
+          },
+          "strokeAlignment": "inner",
+          "padding": [
+            0,
+            60
+          ],
+          "justifyContent": "space_between",
+          "alignItems": "center",
+          "children": [
+            {
+              "type": "frame",
+              "id": "Dc1e0",
+              "name": "Logo Area",
+              "gap": 12,
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "icon",
+                  "id": "uvXHs",
+                  "name": "Flower Icon",
+                  "width": 26,
+                  "height": 26,
+                  "icon": "flower-2",
+                  "library": "lucide",
+                  "fill": "$accent-pink"
+                },
+                {
+                  "type": "frame",
+                  "id": "uSSor",
+                  "name": "Logo Text",
+                  "layout": "vertical",
+                  "gap": 2,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "Ur7nL",
+                      "name": "Logo CN",
+                      "fill": "$text-primary",
+                      "content": "深夜花鋪",
+                      "fontFamily": "Noto Serif TC",
+                      "fontSize": 18,
+                      "fontWeight": "600",
+                      "letterSpacing": 2
+                    },
+                    {
+                      "type": "text",
+                      "id": "FJMSv",
+                      "name": "Logo EN",
+                      "fill": "$text-muted",
+                      "content": "LATE NIGHT FLORA",
+                      "fontFamily": "Inter",
+                      "fontSize": 9,
+                      "fontWeight": "300",
+                      "letterSpacing": 3
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "vuvgg",
+              "name": "Nav Links",
+              "gap": 40,
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "text",
+                  "id": "TXom2",
+                  "name": "首頁",
+                  "fill": "$text-secondary",
+                  "content": "首頁",
+                  "fontFamily": "Noto Serif TC",
+                  "fontSize": 14,
+                  "fontWeight": "normal",
+                  "letterSpacing": 0.5
+                },
+                {
+                  "type": "text",
+                  "id": "gCZ29",
+                  "name": "花卉系列",
+                  "fill": "$text-secondary",
+                  "content": "花卉系列",
+                  "fontFamily": "Noto Serif TC",
+                  "fontSize": 14,
+                  "fontWeight": "normal",
+                  "letterSpacing": 0.5
+                },
+                {
+                  "type": "text",
+                  "id": "LdSw5",
+                  "name": "節慶花禮",
+                  "fill": "$text-secondary",
+                  "content": "節慶花禮",
+                  "fontFamily": "Noto Serif TC",
+                  "fontSize": 14,
+                  "fontWeight": "normal",
+                  "letterSpacing": 0.5
+                },
+                {
+                  "type": "text",
+                  "id": "AZiZz",
+                  "name": "訂閱服務",
+                  "fill": "$text-secondary",
+                  "content": "訂閱服務",
+                  "fontFamily": "Noto Serif TC",
+                  "fontSize": 14,
+                  "fontWeight": "normal",
+                  "letterSpacing": 0.5
+                },
+                {
+                  "type": "text",
+                  "id": "DFtXX",
+                  "name": "關於我們",
+                  "fill": "$text-secondary",
+                  "content": "關於我們",
+                  "fontFamily": "Noto Serif TC",
+                  "fontSize": 14,
+                  "fontWeight": "normal",
+                  "letterSpacing": 0.5
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "tVcRJ",
+              "name": "Nav Right",
+              "gap": 20,
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "icon",
+                  "id": "ViYwX",
+                  "name": "Search",
+                  "width": 18,
+                  "height": 18,
+                  "icon": "search",
+                  "library": "lucide",
+                  "fill": "$text-secondary"
+                },
+                {
+                  "type": "icon",
+                  "id": "nh5jI",
+                  "name": "User",
+                  "width": 18,
+                  "height": 18,
+                  "icon": "user",
+                  "library": "lucide",
+                  "fill": "$text-secondary"
+                },
+                {
+                  "type": "frame",
+                  "id": "s7qyI",
+                  "name": "Cart Wrap",
+                  "width": 30,
+                  "height": 28,
+                  "layout": "none",
+                  "children": [
+                    {
+                      "type": "icon",
+                      "id": "hinL4",
+                      "x": 0,
+                      "y": 4,
+                      "name": "Cart Icon",
+                      "width": 20,
+                      "height": 20,
+                      "icon": "shopping-bag",
+                      "library": "lucide",
+                      "fill": "$accent-pink"
+                    },
+                    {
+                      "type": "frame",
+                      "id": "OF59K",
+                      "x": 14,
+                      "y": 0,
+                      "name": "Badge",
+                      "width": 16,
+                      "height": 16,
+                      "fill": "$accent-pink",
+                      "cornerRadius": 8,
+                      "justifyContent": "center",
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "ONbsS",
+                          "name": "Badge Count",
+                          "fill": "#0D1B2A",
+                          "content": "3",
+                          "fontFamily": "Inter",
+                          "fontSize": 10,
+                          "fontWeight": "700"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "a8sZK",
+          "name": "Page Header",
+          "width": "fill_container",
+          "layout": "vertical",
+          "gap": 14,
+          "padding": [
+            48,
+            120,
+            32,
+            120
+          ],
+          "children": [
+            {
+              "type": "frame",
+              "id": "XDz04",
+              "name": "Breadcrumb",
+              "gap": 8,
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "text",
+                  "id": "E4ydXd",
+                  "name": "Home Link",
+                  "fill": "$text-muted",
+                  "content": "首頁",
+                  "fontFamily": "Inter",
+                  "fontSize": 13,
+                  "fontWeight": "normal"
+                },
+                {
+                  "type": "icon",
+                  "id": "f6evi",
+                  "name": "Chevron",
+                  "width": 12,
+                  "height": 12,
+                  "icon": "chevron-right",
+                  "library": "lucide",
+                  "fill": "$text-muted"
+                },
+                {
+                  "type": "text",
+                  "id": "bJ7HO",
+                  "name": "Cart Link",
+                  "fill": "$accent-pink",
+                  "content": "購物車",
+                  "fontFamily": "Inter",
+                  "fontSize": 13,
+                  "fontWeight": "normal"
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "rmiep",
+              "name": "Title Row",
+              "gap": 16,
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "text",
+                  "id": "E8BNM",
+                  "name": "Page Title",
+                  "fill": "$text-primary",
+                  "content": "我的購物車",
+                  "fontFamily": "Noto Serif TC",
+                  "fontSize": 32,
+                  "fontWeight": "700",
+                  "letterSpacing": 1
+                },
+                {
+                  "type": "text",
+                  "id": "T2TYac",
+                  "name": "Item Count",
+                  "fill": "$text-muted",
+                  "content": "3 件商品",
+                  "fontFamily": "Inter",
+                  "fontSize": 14,
+                  "fontWeight": "normal"
+                }
+              ]
+            },
+            {
+              "type": "rectangle",
+              "cornerRadius": 1,
+              "id": "slYWb",
+              "name": "Title Accent",
+              "fill": "$accent-pink",
+              "width": 56,
+              "height": 2
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "jba3s",
+          "name": "Main Content",
+          "width": "fill_container",
+          "gap": 40,
+          "padding": [
+            0,
+            120,
+            80,
+            120
+          ],
+          "children": [
+            {
+              "type": "frame",
+              "id": "Xv4Dl",
+              "name": "Cart List",
+              "width": "fill_container",
+              "layout": "vertical",
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "kc2B8",
+                  "name": "Cart Header Row",
+                  "width": "fill_container",
+                  "stroke": "$border-subtle",
+                  "strokeWidth": {
+                    "bottom": 1
+                  },
+                  "strokeAlignment": "inner",
+                  "padding": [
+                    0,
+                    0,
+                    16,
+                    0
+                  ],
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "N3DNGg",
+                      "name": "H-商品",
+                      "width": "fill_container",
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "gJ2Ew",
+                          "name": "H-商品 Text",
+                          "fill": "$text-muted",
+                          "content": "商品",
+                          "fontFamily": "Inter",
+                          "fontSize": 11,
+                          "fontWeight": "600",
+                          "letterSpacing": 1.5
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "lpQgp",
+                      "name": "H-單價",
+                      "width": 96,
+                      "justifyContent": "center",
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "d2Zoa",
+                          "name": "H-單價 Text",
+                          "fill": "$text-muted",
+                          "content": "單價",
+                          "fontFamily": "Inter",
+                          "fontSize": 11,
+                          "fontWeight": "600",
+                          "letterSpacing": 1.5
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "eIVnj",
+                      "name": "H-數量",
+                      "width": 116,
+                      "justifyContent": "center",
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "ybDrv",
+                          "name": "H-數量 Text",
+                          "fill": "$text-muted",
+                          "content": "數量",
+                          "fontFamily": "Inter",
+                          "fontSize": 11,
+                          "fontWeight": "600",
+                          "letterSpacing": 1.5
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "sEWR7",
+                      "name": "H-小計",
+                      "width": 96,
+                      "justifyContent": "end",
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "MNk5b",
+                          "name": "H-小計 Text",
+                          "fill": "$text-muted",
+                          "content": "小計",
+                          "fontFamily": "Inter",
+                          "fontSize": 11,
+                          "fontWeight": "600",
+                          "letterSpacing": 1.5
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "TEO36",
+                      "name": "H-刪除",
+                      "width": 36,
+                      "height": 16,
+                      "justifyContent": "end",
+                      "alignItems": "center"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "o4z2JJ",
+                  "name": "Cart Item 1",
+                  "width": "fill_container",
+                  "stroke": "$border-subtle",
+                  "strokeWidth": {
+                    "bottom": 1
+                  },
+                  "strokeAlignment": "inner",
+                  "padding": [
+                    24,
+                    0
+                  ],
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "D5HON",
+                      "name": "Prod Cell",
+                      "width": "fill_container",
+                      "gap": 20,
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "cFJWw",
+                          "name": "Img 1",
+                          "metadata": {
+                            "type": "unsplash",
+                            "username": "missilaria",
+                            "link": "https://unsplash.com/@missilaria",
+                            "author": "Ilaria De Bona"
+                          },
+                          "width": 88,
+                          "height": 88,
+                          "fill": {
+                            "type": "image",
+                            "enabled": true,
+                            "url": "https://images.unsplash.com/photo-1615463366922-26e1f34b56ef?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4NDM0ODN8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODEzMzQwNzJ8&ixlib=rb-4.1.0&q=80&w=1080",
+                            "mode": "fill"
+                          },
+                          "cornerRadius": 8
+                        },
+                        {
+                          "type": "frame",
+                          "id": "O5f42",
+                          "name": "Prod Info",
+                          "layout": "vertical",
+                          "gap": 6,
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "Fnku0",
+                              "name": "Name",
+                              "fill": "$text-primary",
+                              "content": "桃色玫瑰花束",
+                              "fontFamily": "Noto Serif TC",
+                              "fontSize": 15,
+                              "fontWeight": "600"
+                            },
+                            {
+                              "type": "text",
+                              "id": "FrqbN",
+                              "name": "Variety",
+                              "fill": "$text-muted",
+                              "content": "Rosa centifolia · 12 支裝",
+                              "fontFamily": "Inter",
+                              "fontSize": 12,
+                              "fontWeight": "normal"
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "Qa7qX",
+                      "name": "Price Cell",
+                      "width": 96,
+                      "justifyContent": "center",
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "n4ihJ",
+                          "name": "Price",
+                          "fill": "$accent-gold",
+                          "content": "NT$980",
+                          "fontFamily": "Inter",
+                          "fontSize": 14,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "E2RdMX",
+                      "name": "Qty Cell",
+                      "width": 116,
+                      "justifyContent": "center",
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "LymDt",
+                          "name": "Qty Ctrl",
+                          "clip": true,
+                          "cornerRadius": 4,
+                          "stroke": "$border-subtle",
+                          "strokeWidth": 1,
+                          "children": [
+                            {
+                              "type": "frame",
+                              "id": "Z4tZnL",
+                              "name": "Minus Btn",
+                              "width": 32,
+                              "height": 32,
+                              "fill": "$bg-card",
+                              "justifyContent": "center",
+                              "alignItems": "center",
+                              "children": [
+                                {
+                                  "type": "icon",
+                                  "id": "ZxTiZ",
+                                  "name": "Minus",
+                                  "width": 12,
+                                  "height": 12,
+                                  "icon": "minus",
+                                  "library": "lucide",
+                                  "fill": "$text-secondary"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "frame",
+                              "id": "lkA1P",
+                              "name": "Qty Num",
+                              "width": 36,
+                              "height": 32,
+                              "fill": "$bg-card",
+                              "stroke": "$border-subtle",
+                              "strokeWidth": {
+                                "right": 1,
+                                "left": 1
+                              },
+                              "strokeAlignment": "inner",
+                              "justifyContent": "center",
+                              "alignItems": "center",
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "id": "vtC9f",
+                                  "name": "Qty",
+                                  "fill": "$text-primary",
+                                  "content": "1",
+                                  "fontFamily": "Inter",
+                                  "fontSize": 14,
+                                  "fontWeight": "500"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "frame",
+                              "id": "pD1aW",
+                              "name": "Plus Btn",
+                              "width": 32,
+                              "height": 32,
+                              "fill": "$bg-card",
+                              "justifyContent": "center",
+                              "alignItems": "center",
+                              "children": [
+                                {
+                                  "type": "icon",
+                                  "id": "Y6sJCV",
+                                  "name": "Plus",
+                                  "width": 12,
+                                  "height": 12,
+                                  "icon": "plus",
+                                  "library": "lucide",
+                                  "fill": "$text-secondary"
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "i5lalo",
+                      "name": "Sub Cell",
+                      "width": 96,
+                      "justifyContent": "end",
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "uqMZa",
+                          "name": "Subtotal",
+                          "fill": "$text-primary",
+                          "content": "NT$980",
+                          "fontFamily": "Inter",
+                          "fontSize": 14,
+                          "fontWeight": "600"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "x7mYbF",
+                      "name": "Del Cell",
+                      "width": 36,
+                      "justifyContent": "end",
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "icon",
+                          "id": "S0nj9a",
+                          "name": "Trash",
+                          "width": 16,
+                          "height": 16,
+                          "icon": "trash-2",
+                          "library": "lucide",
+                          "fill": "$text-muted"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "HEl1J",
+                  "name": "Cart Item 2",
+                  "width": "fill_container",
+                  "stroke": "$border-subtle",
+                  "strokeWidth": {
+                    "bottom": 1
+                  },
+                  "strokeAlignment": "inner",
+                  "padding": [
+                    24,
+                    0
+                  ],
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "FPWoI",
+                      "name": "Prod Cell",
+                      "width": "fill_container",
+                      "gap": 20,
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "x5jns",
+                          "name": "Img 2",
+                          "metadata": {
+                            "type": "unsplash",
+                            "username": "angella164",
+                            "link": "https://unsplash.com/@angella164",
+                            "author": "Shannon Hong"
+                          },
+                          "width": 88,
+                          "height": 88,
+                          "fill": {
+                            "type": "image",
+                            "enabled": true,
+                            "url": "https://images.unsplash.com/photo-1679397040483-f3b1b5f920c5?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4NDM0ODN8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODEzMzQwNzN8&ixlib=rb-4.1.0&q=80&w=1080",
+                            "mode": "fill"
+                          },
+                          "cornerRadius": 8
+                        },
+                        {
+                          "type": "frame",
+                          "id": "YimEJ",
+                          "name": "Prod Info",
+                          "layout": "vertical",
+                          "gap": 6,
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "zFJlK",
+                              "name": "Name",
+                              "fill": "$text-primary",
+                              "content": "茉莉白玉花圈",
+                              "fontFamily": "Noto Serif TC",
+                              "fontSize": 15,
+                              "fontWeight": "600"
+                            },
+                            {
+                              "type": "text",
+                              "id": "m0XZM9",
+                              "name": "Variety",
+                              "fill": "$text-muted",
+                              "content": "Jasminum sambac · 環型花圈",
+                              "fontFamily": "Inter",
+                              "fontSize": 12,
+                              "fontWeight": "normal"
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "sf7ZF",
+                      "name": "Price Cell",
+                      "width": 96,
+                      "justifyContent": "center",
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "oiOgY",
+                          "name": "Price",
+                          "fill": "$accent-gold",
+                          "content": "NT$750",
+                          "fontFamily": "Inter",
+                          "fontSize": 14,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "iydKv",
+                      "name": "Qty Cell",
+                      "width": 116,
+                      "justifyContent": "center",
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "U7Xjf0",
+                          "name": "Qty Ctrl",
+                          "clip": true,
+                          "cornerRadius": 4,
+                          "stroke": "$border-subtle",
+                          "strokeWidth": 1,
+                          "children": [
+                            {
+                              "type": "frame",
+                              "id": "syVOm",
+                              "name": "Minus Btn",
+                              "width": 32,
+                              "height": 32,
+                              "fill": "$bg-card",
+                              "justifyContent": "center",
+                              "alignItems": "center",
+                              "children": [
+                                {
+                                  "type": "icon",
+                                  "id": "SVKwa",
+                                  "name": "Minus",
+                                  "width": 12,
+                                  "height": 12,
+                                  "icon": "minus",
+                                  "library": "lucide",
+                                  "fill": "$text-secondary"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "frame",
+                              "id": "buyql",
+                              "name": "Qty Num",
+                              "width": 36,
+                              "height": 32,
+                              "fill": "$bg-card",
+                              "stroke": "$border-subtle",
+                              "strokeWidth": {
+                                "right": 1,
+                                "left": 1
+                              },
+                              "strokeAlignment": "inner",
+                              "justifyContent": "center",
+                              "alignItems": "center",
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "id": "GqqoJ",
+                                  "name": "Qty",
+                                  "fill": "$text-primary",
+                                  "content": "2",
+                                  "fontFamily": "Inter",
+                                  "fontSize": 14,
+                                  "fontWeight": "500"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "frame",
+                              "id": "h1Jvw",
+                              "name": "Plus Btn",
+                              "width": 32,
+                              "height": 32,
+                              "fill": "$bg-card",
+                              "justifyContent": "center",
+                              "alignItems": "center",
+                              "children": [
+                                {
+                                  "type": "icon",
+                                  "id": "ISlAT",
+                                  "name": "Plus",
+                                  "width": 12,
+                                  "height": 12,
+                                  "icon": "plus",
+                                  "library": "lucide",
+                                  "fill": "$text-secondary"
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "t7k0r",
+                      "name": "Sub Cell",
+                      "width": 96,
+                      "justifyContent": "end",
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "rsRrE",
+                          "name": "Subtotal",
+                          "fill": "$text-primary",
+                          "content": "NT$1,500",
+                          "fontFamily": "Inter",
+                          "fontSize": 14,
+                          "fontWeight": "600"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "R6P13",
+                      "name": "Del Cell",
+                      "width": 36,
+                      "justifyContent": "end",
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "icon",
+                          "id": "gwgO0",
+                          "name": "Trash",
+                          "width": 16,
+                          "height": 16,
+                          "icon": "trash-2",
+                          "library": "lucide",
+                          "fill": "$text-muted"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "x89fpQ",
+                  "name": "Cart Item 3",
+                  "width": "fill_container",
+                  "stroke": "$border-subtle",
+                  "strokeWidth": {
+                    "bottom": 1
+                  },
+                  "strokeAlignment": "inner",
+                  "padding": [
+                    24,
+                    0
+                  ],
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "qRYDf",
+                      "name": "Prod Cell",
+                      "width": "fill_container",
+                      "gap": 20,
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "J8712t",
+                          "name": "Img 3",
+                          "metadata": {
+                            "type": "unsplash",
+                            "username": "dhirajjj23",
+                            "link": "https://unsplash.com/@dhirajjj23",
+                            "author": "dhiraj kumar"
+                          },
+                          "width": 88,
+                          "height": 88,
+                          "fill": {
+                            "type": "image",
+                            "enabled": true,
+                            "url": "https://images.unsplash.com/photo-1769286145156-70a40fff80ec?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4NDM0ODN8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODEzMzQwNzN8&ixlib=rb-4.1.0&q=80&w=1080",
+                            "mode": "fill"
+                          },
+                          "cornerRadius": 8
+                        },
+                        {
+                          "type": "frame",
+                          "id": "BQxUT",
+                          "name": "Prod Info",
+                          "layout": "vertical",
+                          "gap": 6,
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "KvKmp",
+                              "name": "Name",
+                              "fill": "$text-primary",
+                              "content": "乾燥永生花禮盒",
+                              "fontFamily": "Noto Serif TC",
+                              "fontSize": 15,
+                              "fontWeight": "600"
+                            },
+                            {
+                              "type": "text",
+                              "id": "N1abd",
+                              "name": "Variety",
+                              "fill": "$text-muted",
+                              "content": "Mixed Dried Botanicals · 禮盒裝",
+                              "fontFamily": "Inter",
+                              "fontSize": 12,
+                              "fontWeight": "normal"
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "MLLiA",
+                      "name": "Price Cell",
+                      "width": 96,
+                      "justifyContent": "center",
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "U4igUe",
+                          "name": "Price",
+                          "fill": "$accent-gold",
+                          "content": "NT$1,200",
+                          "fontFamily": "Inter",
+                          "fontSize": 14,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "XUYXb",
+                      "name": "Qty Cell",
+                      "width": 116,
+                      "justifyContent": "center",
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "IjvZI",
+                          "name": "Qty Ctrl",
+                          "clip": true,
+                          "cornerRadius": 4,
+                          "stroke": "$border-subtle",
+                          "strokeWidth": 1,
+                          "children": [
+                            {
+                              "type": "frame",
+                              "id": "X7Wt36",
+                              "name": "Minus Btn",
+                              "width": 32,
+                              "height": 32,
+                              "fill": "$bg-card",
+                              "justifyContent": "center",
+                              "alignItems": "center",
+                              "children": [
+                                {
+                                  "type": "icon",
+                                  "id": "fNm8o",
+                                  "name": "Minus",
+                                  "width": 12,
+                                  "height": 12,
+                                  "icon": "minus",
+                                  "library": "lucide",
+                                  "fill": "$text-secondary"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "frame",
+                              "id": "xgCoq",
+                              "name": "Qty Num",
+                              "width": 36,
+                              "height": 32,
+                              "fill": "$bg-card",
+                              "stroke": "$border-subtle",
+                              "strokeWidth": {
+                                "right": 1,
+                                "left": 1
+                              },
+                              "strokeAlignment": "inner",
+                              "justifyContent": "center",
+                              "alignItems": "center",
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "id": "N1hpXG",
+                                  "name": "Qty",
+                                  "fill": "$text-primary",
+                                  "content": "1",
+                                  "fontFamily": "Inter",
+                                  "fontSize": 14,
+                                  "fontWeight": "500"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "frame",
+                              "id": "zv70J",
+                              "name": "Plus Btn",
+                              "width": 32,
+                              "height": 32,
+                              "fill": "$bg-card",
+                              "justifyContent": "center",
+                              "alignItems": "center",
+                              "children": [
+                                {
+                                  "type": "icon",
+                                  "id": "RimkU",
+                                  "name": "Plus",
+                                  "width": 12,
+                                  "height": 12,
+                                  "icon": "plus",
+                                  "library": "lucide",
+                                  "fill": "$text-secondary"
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "Aa6ds",
+                      "name": "Sub Cell",
+                      "width": 96,
+                      "justifyContent": "end",
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "ZAHZa",
+                          "name": "Subtotal",
+                          "fill": "$text-primary",
+                          "content": "NT$1,200",
+                          "fontFamily": "Inter",
+                          "fontSize": 14,
+                          "fontWeight": "600"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "e7QYX",
+                      "name": "Del Cell",
+                      "width": 36,
+                      "justifyContent": "end",
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "icon",
+                          "id": "T8qVem",
+                          "name": "Trash",
+                          "width": 16,
+                          "height": 16,
+                          "icon": "trash-2",
+                          "library": "lucide",
+                          "fill": "$text-muted"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "w6V7K",
+                  "name": "Continue Row",
+                  "width": "fill_container",
+                  "padding": [
+                    24,
+                    0,
+                    0,
+                    0
+                  ],
+                  "justifyContent": "space_between",
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "HF75T",
+                      "name": "Continue Btn",
+                      "gap": 8,
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "icon",
+                          "id": "kyKrS",
+                          "name": "Arrow Left",
+                          "width": 16,
+                          "height": 16,
+                          "icon": "arrow-left",
+                          "library": "lucide",
+                          "fill": "$text-secondary"
+                        },
+                        {
+                          "type": "text",
+                          "id": "Zm1tI",
+                          "name": "Continue Text",
+                          "fill": "$text-secondary",
+                          "content": "繼續購物",
+                          "fontFamily": "Noto Serif TC",
+                          "fontSize": 14,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "dyRaO",
+                      "name": "Clear Btn",
+                      "gap": 6,
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "icon",
+                          "id": "clKCy",
+                          "name": "Trash All",
+                          "width": 14,
+                          "height": 14,
+                          "icon": "trash-2",
+                          "library": "lucide",
+                          "fill": "$text-muted"
+                        },
+                        {
+                          "type": "text",
+                          "id": "Z0s3Dm",
+                          "name": "Clear Text",
+                          "fill": "$text-muted",
+                          "content": "清空購物車",
+                          "fontFamily": "Inter",
+                          "fontSize": 13,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "ClH0K",
+              "name": "Order Summary Panel",
+              "width": 400,
+              "layout": "vertical",
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "z70JnP",
+                  "name": "Summary Card",
+                  "width": "fill_container",
+                  "fill": "$bg-card",
+                  "cornerRadius": 12,
+                  "stroke": "$border-subtle",
+                  "strokeWidth": 1,
+                  "layout": "vertical",
+                  "padding": 32,
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "P4eDfm",
+                      "name": "Summary Title Area",
+                      "width": "fill_container",
+                      "stroke": "$border-subtle",
+                      "strokeWidth": {
+                        "bottom": 1
+                      },
+                      "strokeAlignment": "inner",
+                      "layout": "vertical",
+                      "gap": 12,
+                      "padding": [
+                        0,
+                        0,
+                        24,
+                        0
+                      ],
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "ADbjs",
+                          "name": "Summary Title",
+                          "fill": "$text-primary",
+                          "content": "訂單摘要",
+                          "fontFamily": "Noto Serif TC",
+                          "fontSize": 20,
+                          "fontWeight": "700",
+                          "letterSpacing": 1
+                        },
+                        {
+                          "type": "rectangle",
+                          "cornerRadius": 1,
+                          "id": "F5JrLF",
+                          "name": "Title Accent",
+                          "fill": "$accent-gold",
+                          "width": 32,
+                          "height": 2
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "u4b0Tg",
+                      "name": "Summary Items",
+                      "width": "fill_container",
+                      "stroke": "$border-subtle",
+                      "strokeWidth": {
+                        "bottom": 1
+                      },
+                      "strokeAlignment": "inner",
+                      "layout": "vertical",
+                      "gap": 16,
+                      "padding": [
+                        24,
+                        0
+                      ],
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "sgVBw",
+                          "name": "Row 商品小計",
+                          "width": "fill_container",
+                          "justifyContent": "space_between",
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "wCQ2a",
+                              "name": "Label",
+                              "fill": "$text-secondary",
+                              "content": "商品小計",
+                              "fontFamily": "Noto Serif TC",
+                              "fontSize": 14,
+                              "fontWeight": "normal"
+                            },
+                            {
+                              "type": "text",
+                              "id": "S2uCR",
+                              "name": "Value",
+                              "fill": "$text-primary",
+                              "content": "NT$3,680",
+                              "fontFamily": "Inter",
+                              "fontSize": 14,
+                              "fontWeight": "normal"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "WhrhS",
+                          "name": "Row 運費",
+                          "width": "fill_container",
+                          "justifyContent": "space_between",
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "KTvZb",
+                              "name": "Label",
+                              "fill": "$text-secondary",
+                              "content": "運費",
+                              "fontFamily": "Noto Serif TC",
+                              "fontSize": 14,
+                              "fontWeight": "normal"
+                            },
+                            {
+                              "type": "text",
+                              "id": "BqwgI",
+                              "name": "Value",
+                              "fill": "$text-primary",
+                              "content": "NT$100",
+                              "fontFamily": "Inter",
+                              "fontSize": 14,
+                              "fontWeight": "normal"
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "T6GZXk",
+                      "name": "Free Ship Note",
+                      "width": "fill_container",
+                      "stroke": "$border-subtle",
+                      "strokeWidth": {
+                        "bottom": 1
+                      },
+                      "strokeAlignment": "inner",
+                      "gap": 8,
+                      "padding": [
+                        14,
+                        0
+                      ],
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "icon",
+                          "id": "a0qRF",
+                          "name": "Truck",
+                          "width": 14,
+                          "height": 14,
+                          "icon": "truck",
+                          "library": "lucide",
+                          "fill": "$accent-gold"
+                        },
+                        {
+                          "type": "text",
+                          "id": "JuBrn",
+                          "name": "Free Ship Text",
+                          "fill": "$accent-gold",
+                          "content": "再購 NT$320 即享免運優惠",
+                          "fontFamily": "Inter",
+                          "fontSize": 12,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "pGvpv",
+                      "name": "Discount Section",
+                      "width": "fill_container",
+                      "stroke": "$border-subtle",
+                      "strokeWidth": {
+                        "bottom": 1
+                      },
+                      "strokeAlignment": "inner",
+                      "layout": "vertical",
+                      "gap": 12,
+                      "padding": [
+                        24,
+                        0
+                      ],
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "m1TiFR",
+                          "name": "Discount Label",
+                          "fill": "$text-secondary",
+                          "content": "折扣碼",
+                          "fontFamily": "Noto Serif TC",
+                          "fontSize": 13,
+                          "fontWeight": "normal",
+                          "letterSpacing": 0.5
+                        },
+                        {
+                          "type": "frame",
+                          "id": "r0Imgo",
+                          "name": "Discount Row",
+                          "width": "fill_container",
+                          "gap": 8,
+                          "children": [
+                            {
+                              "type": "frame",
+                              "id": "TAd5p",
+                              "name": "Input Box",
+                              "width": "fill_container",
+                              "height": 44,
+                              "fill": "$bg-deep",
+                              "cornerRadius": 6,
+                              "stroke": "$border-subtle",
+                              "strokeWidth": 1,
+                              "padding": [
+                                0,
+                                14
+                              ],
+                              "alignItems": "center",
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "id": "EOJ64",
+                                  "name": "Placeholder",
+                                  "fill": "$text-muted",
+                                  "content": "輸入折扣碼",
+                                  "fontFamily": "Inter",
+                                  "fontSize": 13,
+                                  "fontWeight": "normal"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "frame",
+                              "id": "mtGgN",
+                              "name": "Apply Btn",
+                              "height": 44,
+                              "fill": "$border-subtle",
+                              "cornerRadius": 6,
+                              "padding": [
+                                0,
+                                20
+                              ],
+                              "justifyContent": "center",
+                              "alignItems": "center",
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "id": "K94uJG",
+                                  "name": "Apply Text",
+                                  "fill": "$text-secondary",
+                                  "content": "套用",
+                                  "fontFamily": "Noto Serif TC",
+                                  "fontSize": 13,
+                                  "fontWeight": "normal"
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "nw7hm",
+                      "name": "Total Section",
+                      "width": "fill_container",
+                      "padding": [
+                        24,
+                        0
+                      ],
+                      "justifyContent": "space_between",
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "WvKVf",
+                          "name": "Total Label",
+                          "fill": "$text-primary",
+                          "content": "合計",
+                          "fontFamily": "Noto Serif TC",
+                          "fontSize": 18,
+                          "fontWeight": "700"
+                        },
+                        {
+                          "type": "frame",
+                          "id": "n2gN5N",
+                          "name": "Total Right",
+                          "layout": "vertical",
+                          "gap": 4,
+                          "alignItems": "end",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "C1Isf",
+                              "name": "Total Amount",
+                              "fill": "$text-primary",
+                              "content": "NT$3,780",
+                              "fontFamily": "Inter",
+                              "fontSize": 26,
+                              "fontWeight": "700"
+                            },
+                            {
+                              "type": "text",
+                              "id": "C4ENMV",
+                              "name": "Tax Note",
+                              "fill": "$text-muted",
+                              "content": "含稅・不含運費",
+                              "fontFamily": "Inter",
+                              "fontSize": 11,
+                              "fontWeight": "normal"
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "raxFG",
+                      "name": "Checkout Btn",
+                      "width": "fill_container",
+                      "height": 56,
+                      "fill": "$accent-pink",
+                      "cornerRadius": 8,
+                      "gap": 10,
+                      "justifyContent": "center",
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "icon",
+                          "id": "Bjhjs",
+                          "name": "Lock Icon",
+                          "width": 16,
+                          "height": 16,
+                          "icon": "lock",
+                          "library": "lucide",
+                          "fill": "#0D1B2A"
+                        },
+                        {
+                          "type": "text",
+                          "id": "u5L6Oy",
+                          "name": "Checkout Text",
+                          "fill": "#0D1B2A",
+                          "content": "前往結帳",
+                          "fontFamily": "Noto Serif TC",
+                          "fontSize": 16,
+                          "fontWeight": "700",
+                          "letterSpacing": 1
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "mmBcv",
+                      "name": "Security Note",
+                      "width": "fill_container",
+                      "gap": 8,
+                      "padding": [
+                        16,
+                        0,
+                        0,
+                        0
+                      ],
+                      "justifyContent": "center",
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "icon",
+                          "id": "appP8",
+                          "name": "Shield",
+                          "width": 14,
+                          "height": 14,
+                          "icon": "shield-check",
+                          "library": "lucide",
+                          "fill": "$text-muted"
+                        },
+                        {
+                          "type": "text",
+                          "id": "h8EWPy",
+                          "name": "Sec Text",
+                          "fill": "$text-muted",
+                          "content": "SSL 加密安全結帳",
+                          "fontFamily": "Inter",
+                          "fontSize": 12,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "d7eum4",
+                      "name": "Pay Icons",
+                      "width": "fill_container",
+                      "gap": 8,
+                      "padding": [
+                        14,
+                        0,
+                        0,
+                        0
+                      ],
+                      "justifyContent": "center",
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "s1KMx",
+                          "name": "VISA",
+                          "fill": "$bg-deep",
+                          "cornerRadius": 4,
+                          "stroke": "$border-subtle",
+                          "strokeWidth": 1,
+                          "padding": [
+                            4,
+                            10
+                          ],
+                          "justifyContent": "center",
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "jOJ7i",
+                              "name": "VISA Label",
+                              "fill": "$text-muted",
+                              "content": "VISA",
+                              "fontFamily": "Inter",
+                              "fontSize": 9,
+                              "fontWeight": "600"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "w71AP",
+                          "name": "Mastercard",
+                          "fill": "$bg-deep",
+                          "cornerRadius": 4,
+                          "stroke": "$border-subtle",
+                          "strokeWidth": 1,
+                          "padding": [
+                            4,
+                            10
+                          ],
+                          "justifyContent": "center",
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "X2EmiL",
+                              "name": "Mastercard Label",
+                              "fill": "$text-muted",
+                              "content": "Mastercard",
+                              "fontFamily": "Inter",
+                              "fontSize": 9,
+                              "fontWeight": "600"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "s6mXoh",
+                          "name": "JCB",
+                          "fill": "$bg-deep",
+                          "cornerRadius": 4,
+                          "stroke": "$border-subtle",
+                          "strokeWidth": 1,
+                          "padding": [
+                            4,
+                            10
+                          ],
+                          "justifyContent": "center",
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "KOwLK",
+                              "name": "JCB Label",
+                              "fill": "$text-muted",
+                              "content": "JCB",
+                              "fontFamily": "Inter",
+                              "fontSize": 9,
+                              "fontWeight": "600"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "AjBmO",
+                          "name": "LINE Pay",
+                          "fill": "$bg-deep",
+                          "cornerRadius": 4,
+                          "stroke": "$border-subtle",
+                          "strokeWidth": 1,
+                          "padding": [
+                            4,
+                            10
+                          ],
+                          "justifyContent": "center",
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "zFmxW",
+                              "name": "LINE Pay Label",
+                              "fill": "$text-muted",
+                              "content": "LINE Pay",
+                              "fontFamily": "Inter",
+                              "fontSize": 9,
+                              "fontWeight": "600"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "frame",
+      "id": "SHPHK",
+      "x": 1520,
+      "y": 2680,
+      "name": "購物車頁 - 空車狀態",
+      "clip": true,
+      "width": 1440,
+      "height": 820,
+      "fill": "$bg-deep",
+      "layout": "vertical",
+      "children": [
+        {
+          "type": "frame",
+          "id": "x8noX",
+          "name": "Navigation",
+          "width": "fill_container",
+          "height": 80,
+          "fill": "$nav-bg",
+          "stroke": "$border-subtle",
+          "strokeWidth": {
+            "bottom": 1
+          },
+          "strokeAlignment": "inner",
+          "padding": [
+            0,
+            60
+          ],
+          "justifyContent": "space_between",
+          "alignItems": "center",
+          "children": [
+            {
+              "type": "frame",
+              "id": "M4tZAZ",
+              "name": "Logo Area",
+              "gap": 12,
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "icon",
+                  "id": "w36K9",
+                  "name": "Flower Icon",
+                  "width": 26,
+                  "height": 26,
+                  "icon": "flower-2",
+                  "library": "lucide",
+                  "fill": "$accent-pink"
+                },
+                {
+                  "type": "frame",
+                  "id": "Q1ByPA",
+                  "name": "Logo Text",
+                  "layout": "vertical",
+                  "gap": 2,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "fqrLY",
+                      "name": "Logo CN",
+                      "fill": "$text-primary",
+                      "content": "深夜花鋪",
+                      "fontFamily": "Noto Serif TC",
+                      "fontSize": 18,
+                      "fontWeight": "600",
+                      "letterSpacing": 2
+                    },
+                    {
+                      "type": "text",
+                      "id": "yujlM",
+                      "name": "Logo EN",
+                      "fill": "$text-muted",
+                      "content": "LATE NIGHT FLORA",
+                      "fontFamily": "Inter",
+                      "fontSize": 9,
+                      "fontWeight": "300",
+                      "letterSpacing": 3
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "hUl9t",
+              "name": "Nav Links",
+              "gap": 40,
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "text",
+                  "id": "Ld8zm",
+                  "name": "首頁",
+                  "fill": "$text-secondary",
+                  "content": "首頁",
+                  "fontFamily": "Noto Serif TC",
+                  "fontSize": 14,
+                  "fontWeight": "normal",
+                  "letterSpacing": 0.5
+                },
+                {
+                  "type": "text",
+                  "id": "dx12w",
+                  "name": "花卉系列",
+                  "fill": "$text-secondary",
+                  "content": "花卉系列",
+                  "fontFamily": "Noto Serif TC",
+                  "fontSize": 14,
+                  "fontWeight": "normal",
+                  "letterSpacing": 0.5
+                },
+                {
+                  "type": "text",
+                  "id": "SD6Oa",
+                  "name": "節慶花禮",
+                  "fill": "$text-secondary",
+                  "content": "節慶花禮",
+                  "fontFamily": "Noto Serif TC",
+                  "fontSize": 14,
+                  "fontWeight": "normal",
+                  "letterSpacing": 0.5
+                },
+                {
+                  "type": "text",
+                  "id": "HnZUE",
+                  "name": "訂閱服務",
+                  "fill": "$text-secondary",
+                  "content": "訂閱服務",
+                  "fontFamily": "Noto Serif TC",
+                  "fontSize": 14,
+                  "fontWeight": "normal",
+                  "letterSpacing": 0.5
+                },
+                {
+                  "type": "text",
+                  "id": "W2dKt7",
+                  "name": "關於我們",
+                  "fill": "$text-secondary",
+                  "content": "關於我們",
+                  "fontFamily": "Noto Serif TC",
+                  "fontSize": 14,
+                  "fontWeight": "normal",
+                  "letterSpacing": 0.5
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "FtQTu",
+              "name": "Nav Right",
+              "gap": 20,
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "icon",
+                  "id": "OnJtf",
+                  "name": "Search",
+                  "width": 18,
+                  "height": 18,
+                  "icon": "search",
+                  "library": "lucide",
+                  "fill": "$text-secondary"
+                },
+                {
+                  "type": "icon",
+                  "id": "oPoCP",
+                  "name": "User",
+                  "width": 18,
+                  "height": 18,
+                  "icon": "user",
+                  "library": "lucide",
+                  "fill": "$text-secondary"
+                },
+                {
+                  "type": "icon",
+                  "id": "uUD0a",
+                  "name": "Cart",
+                  "width": 20,
+                  "height": 20,
+                  "icon": "shopping-bag",
+                  "library": "lucide",
+                  "fill": "$text-secondary"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "RjlxF",
+          "name": "Breadcrumb",
+          "gap": 8,
+          "padding": [
+            32,
+            120,
+            0,
+            120
+          ],
+          "alignItems": "center",
+          "children": [
+            {
+              "type": "text",
+              "id": "qOa4l",
+              "name": "Home",
+              "fill": "$text-muted",
+              "content": "首頁",
+              "fontFamily": "Inter",
+              "fontSize": 13,
+              "fontWeight": "normal"
+            },
+            {
+              "type": "icon",
+              "id": "DcP2j",
+              "name": "Chevron",
+              "width": 12,
+              "height": 12,
+              "icon": "chevron-right",
+              "library": "lucide",
+              "fill": "$text-muted"
+            },
+            {
+              "type": "text",
+              "id": "uXHN4",
+              "name": "Cart",
+              "fill": "$accent-pink",
+              "content": "購物車",
+              "fontFamily": "Inter",
+              "fontSize": 13,
+              "fontWeight": "normal"
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "irbtW",
+          "name": "Empty State",
+          "width": "fill_container",
+          "height": "fill_container",
+          "layout": "vertical",
+          "gap": 28,
+          "justifyContent": "center",
+          "alignItems": "center",
+          "children": [
+            {
+              "type": "frame",
+              "id": "qcFEC",
+              "name": "Icon Wrap",
+              "width": 100,
+              "height": 100,
+              "fill": "$bg-card",
+              "cornerRadius": 50,
+              "stroke": "$accent-pink",
+              "strokeWidth": 1,
+              "justifyContent": "center",
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "icon",
+                  "id": "Awr49",
+                  "name": "Empty Flower",
+                  "width": 44,
+                  "height": 44,
+                  "icon": "flower",
+                  "library": "lucide",
+                  "fill": "$accent-pink"
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "id": "yh2XL",
+              "name": "Empty Title",
+              "fill": "$text-primary",
+              "content": "購物車是空的",
+              "fontFamily": "Noto Serif TC",
+              "fontSize": 30,
+              "fontWeight": "700",
+              "letterSpacing": 1
+            },
+            {
+              "type": "text",
+              "id": "iBr89",
+              "name": "Empty Subtitle",
+              "fill": "$text-secondary",
+              "content": "在深夜的靜謐中，讓一束花為你帶來溫柔的陪伴",
+              "fontFamily": "Noto Serif TC",
+              "fontSize": 15,
+              "fontWeight": "normal",
+              "letterSpacing": 0.5
+            },
+            {
+              "type": "frame",
+              "id": "oHMX3",
+              "name": "Browse Btn",
+              "height": 52,
+              "fill": "$accent-pink",
+              "cornerRadius": 8,
+              "gap": 10,
+              "padding": [
+                0,
+                40
+              ],
+              "justifyContent": "center",
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "icon",
+                  "id": "maH3M",
+                  "name": "Flower Btn Icon",
+                  "width": 18,
+                  "height": 18,
+                  "icon": "flower-2",
+                  "library": "lucide",
+                  "fill": "#0D1B2A"
+                },
+                {
+                  "type": "text",
+                  "id": "W5Z6O",
+                  "name": "Browse Text",
+                  "fill": "#0D1B2A",
+                  "content": "探索花卉系列",
+                  "fontFamily": "Noto Serif TC",
+                  "fontSize": 15,
+                  "fontWeight": "700",
+                  "letterSpacing": 1
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "UDMBW",
+              "name": "Divider Row",
+              "gap": 16,
+              "padding": [
+                16,
+                0,
+                0,
+                0
+              ],
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "rectangle",
+                  "id": "hV1UY",
+                  "name": "Line L",
+                  "fill": "$border-subtle",
+                  "width": 64,
+                  "height": 1
+                },
+                {
+                  "type": "text",
+                  "id": "PSyED",
+                  "name": "Divider Text",
+                  "fill": "$text-muted",
+                  "content": "你可能會喜歡",
+                  "fontFamily": "Noto Serif TC",
+                  "fontSize": 13,
+                  "fontWeight": "normal",
+                  "letterSpacing": 2
+                },
+                {
+                  "type": "rectangle",
+                  "id": "p1cMn",
+                  "name": "Line R",
+                  "fill": "$border-subtle",
+                  "width": 64,
+                  "height": 1
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "OQanm",
+              "name": "Suggestions Row",
+              "gap": 20,
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "I9ixk",
+                  "name": "玫瑰花束",
+                  "clip": true,
+                  "width": 180,
+                  "fill": "$bg-card",
+                  "cornerRadius": 8,
+                  "stroke": "$border-subtle",
+                  "strokeWidth": 1,
+                  "layout": "vertical",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "hCNpM",
+                      "name": "玫瑰花束 Img",
+                      "metadata": {
+                        "type": "unsplash",
+                        "username": "jonathansancheziam",
+                        "link": "https://unsplash.com/@jonathansancheziam",
+                        "author": "Jonathan Sanchez"
+                      },
+                      "width": 180,
+                      "height": 140,
+                      "fill": {
+                        "type": "image",
+                        "enabled": true,
+                        "url": "https://images.unsplash.com/photo-1655744342825-58a674e9196c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4NDM0ODN8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODEzMzQxNDN8&ixlib=rb-4.1.0&q=80&w=1080",
+                        "mode": "fill"
+                      }
+                    },
+                    {
+                      "type": "frame",
+                      "id": "o6OLk",
+                      "name": "Card Info",
+                      "layout": "vertical",
+                      "gap": 6,
+                      "padding": [
+                        14,
+                        14,
+                        16,
+                        14
+                      ],
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "OKih6",
+                          "name": "Card Name",
+                          "fill": "$text-primary",
+                          "content": "玫瑰花束",
+                          "fontFamily": "Noto Serif TC",
+                          "fontSize": 14,
+                          "fontWeight": "600"
+                        },
+                        {
+                          "type": "text",
+                          "id": "LWwGP",
+                          "name": "Card Price",
+                          "fill": "$accent-gold",
+                          "content": "NT$980",
+                          "fontFamily": "Inter",
+                          "fontSize": 13,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "RDssf",
+                  "name": "向日葵禮籃",
+                  "clip": true,
+                  "width": 180,
+                  "fill": "$bg-card",
+                  "cornerRadius": 8,
+                  "stroke": "$border-subtle",
+                  "strokeWidth": 1,
+                  "layout": "vertical",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "csavq",
+                      "name": "向日葵禮籃 Img",
+                      "metadata": {
+                        "type": "unsplash",
+                        "username": "gutsalyuk",
+                        "link": "https://unsplash.com/@gutsalyuk",
+                        "author": "Людмила Гуцалюк"
+                      },
+                      "width": 180,
+                      "height": 140,
+                      "fill": {
+                        "type": "image",
+                        "enabled": true,
+                        "url": "https://images.unsplash.com/photo-1696242096163-2d306344a339?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4NDM0ODN8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODEzMzQxNDR8&ixlib=rb-4.1.0&q=80&w=1080",
+                        "mode": "fill"
+                      }
+                    },
+                    {
+                      "type": "frame",
+                      "id": "l0GBQ",
+                      "name": "Card Info",
+                      "layout": "vertical",
+                      "gap": 6,
+                      "padding": [
+                        14,
+                        14,
+                        16,
+                        14
+                      ],
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "G4OR9R",
+                          "name": "Card Name",
+                          "fill": "$text-primary",
+                          "content": "向日葵禮籃",
+                          "fontFamily": "Noto Serif TC",
+                          "fontSize": 14,
+                          "fontWeight": "600"
+                        },
+                        {
+                          "type": "text",
+                          "id": "cCjbC",
+                          "name": "Card Price",
+                          "fill": "$accent-gold",
+                          "content": "NT$1,280",
+                          "fontFamily": "Inter",
+                          "fontSize": 13,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "n0i0dv",
+                  "name": "蘭花盆栽",
+                  "clip": true,
+                  "width": 180,
+                  "fill": "$bg-card",
+                  "cornerRadius": 8,
+                  "stroke": "$border-subtle",
+                  "strokeWidth": 1,
+                  "layout": "vertical",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "SdMgR",
+                      "name": "蘭花盆栽 Img",
+                      "metadata": {
+                        "type": "unsplash",
+                        "username": "hemda",
+                        "link": "https://unsplash.com/@hemda",
+                        "author": "Hemda Massil"
+                      },
+                      "width": 180,
+                      "height": 140,
+                      "fill": {
+                        "type": "image",
+                        "enabled": true,
+                        "url": "https://images.unsplash.com/photo-1666437717535-c0c80440cce5?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4NDM0ODN8MHwxfHJhbmRvbXx8fHx8fHx8fDE3ODEzMzQxNDR8&ixlib=rb-4.1.0&q=80&w=1080",
+                        "mode": "fill"
+                      }
+                    },
+                    {
+                      "type": "frame",
+                      "id": "UMYCU",
+                      "name": "Card Info",
+                      "layout": "vertical",
+                      "gap": 6,
+                      "padding": [
+                        14,
+                        14,
+                        16,
+                        14
+                      ],
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "y6NId",
+                          "name": "Card Name",
+                          "fill": "$text-primary",
+                          "content": "蘭花盆栽",
+                          "fontFamily": "Noto Serif TC",
+                          "fontSize": 14,
+                          "fontWeight": "600"
+                        },
+                        {
+                          "type": "text",
+                          "id": "gZjIh",
+                          "name": "Card Price",
+                          "fill": "$accent-gold",
+                          "content": "NT$1,580",
+                          "fontFamily": "Inter",
+                          "fontSize": 13,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "variables": {
+    "accent-gold": {
+      "type": "color",
+      "value": "#C9A96E"
+    },
+    "accent-pink": {
+      "type": "color",
+      "value": "#E8A4A4"
+    },
+    "bg-card": {
+      "type": "color",
+      "value": "#132234"
+    },
+    "bg-card-hover": {
+      "type": "color",
+      "value": "#1A2E45"
+    },
+    "bg-deep": {
+      "type": "color",
+      "value": "#0D1B2A"
+    },
+    "border-subtle": {
+      "type": "color",
+      "value": "#1E3448"
+    },
+    "nav-bg": {
+      "type": "color",
+      "value": "#0A1520"
+    },
+    "text-muted": {
+      "type": "color",
+      "value": "#5B7A8E"
+    },
+    "text-primary": {
+      "type": "color",
+      "value": "#F5EFE6"
+    },
+    "text-secondary": {
+      "type": "color",
+      "value": "#A8BCC8"
+    }
+  }
+}
